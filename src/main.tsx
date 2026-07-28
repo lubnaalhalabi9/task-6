@@ -27,7 +27,11 @@ const router = createBrowserRouter([
       },
     ],
   },
-]);
+],
+{
+  basename:"/task-6"
+}
+);
 
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
