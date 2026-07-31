@@ -63,7 +63,7 @@ const BlogDetail = ({ blogId }: BlogDetailProps) => {
       {/* Cover Image */}
       <div>
         <img
-          src={blog.coverImage}
+          src={import.meta.env.BASE_URL  + blog.coverImage}
           alt={blog.title}
           className="w-full object-cover h-106.5 my-3"
         />
@@ -113,7 +113,7 @@ const BlogDetail = ({ blogId }: BlogDetailProps) => {
               {section.image &&
                 section.imageAfterBlock === i && (
                   <img
-                    src={section.image}
+                    src={import.meta.env.BASE_URL  + section.image}
                     alt={`Section ${index + 1}`}
                     className="w-full object-cover h-106.5 my-3"
                   />

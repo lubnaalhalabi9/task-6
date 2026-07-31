@@ -15,7 +15,7 @@ const BlogCard = ({  id,  coverImage,  title,  author,  date,  day, shortDescrip
       <div className={` overflow-hidden ${horizontal ? isLarge ? "md:w-1/2 shrink-0" : "sm:w-64 shrink-0" : ""
       }`}>
         <img
-          src={coverImage}
+          src={import.meta.env.BASE_URL + coverImage}
           alt={title}
           className={`w-full object-cover transition duration-300 hover:scale-103 ${
             horizontal ? isLarge ? "h-64 md:h-80" : "h-48 sm:h-full" : "h-60" }`}
