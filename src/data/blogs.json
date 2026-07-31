@@ -5,7 +5,7 @@
     "author": "Alec Whitten",
     "date": "1 Jan 2023",
     "day": "Sunday",
-    "coverImage": "/src/assets/images/blog1.jpg",
+    "coverImage": "images/blog1.jpg",
     "shortDescription": "Like to know the secrets of transforming a 2-14 team into a 3x Super Bowl winning Dynasty?",
     "categories": [
       { "name": "Leadership", "className": "text-[#6941C6] bg-[#F9F5FF]"  },
@@ -13,7 +13,7 @@
     ],
     "sections" : [
         {
-            "image":"/src/assets/images/details2.png",
+            "image":"images/details2.png",
             "imageAfterBlock": 1 ,
             "blocks":[
                 {
@@ -43,7 +43,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details3.png",
+            "image": "images/details3.png",
             "imageAfterBlock": 3,
             "blocks": [  
                 {
@@ -68,7 +68,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details4.png",
+            "image": "images/details4.png",
             "imageAfterBlock": 2,
             "blocks": [
                 {
@@ -95,7 +95,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details5.png",
+            "image": "images/details5.png",
             "imageAfterBlock": 1,
             "blocks": [
                 {
@@ -118,7 +118,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details7.png",
+            "image": "images/details7.png",
             "imageAfterBlock": 1,
             "blocks": [
               {
@@ -141,7 +141,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details6.png",
+          "image": "images/details6.png",
           "imageAfterBlock": 1,
           "blocks": [
             {
@@ -164,7 +164,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details8.png",
+            "image": "images/details8.png",
             "imageAfterBlock": 4,
             "blocks": [
               {
@@ -199,7 +199,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details9.png",
+            "image": "images/details9.png",
             "imageAfterBlock": 3,
             "blocks": [
               {
@@ -224,7 +224,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details10.png",
+          "image": "images/details10.png",
           "imageAfterBlock": 0,
           "blocks": [
               {
@@ -256,7 +256,7 @@
     "author": "Demi WIlkinson",
     "date": "1 Jan 2023",
     "day": "Sunday",
-    "coverImage": "/src/assets/images/blog2.jpg",
+    "coverImage": "images/blog2.jpg",
     "shortDescription": "Mental models are simple expressions of complex processes or relationships.",
     "categories": [
       { "name": "Product", "className": "text-[#026AA2] bg-[#F0F9FF]" },
@@ -265,7 +265,7 @@
     ],
     "sections" : [
         {
-            "image":"/src/assets/images/details2.png",
+            "image":"images/details2.png",
             "imageAfterBlock": 1 ,
             "blocks":[
                 {
@@ -295,7 +295,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details3.png",
+            "image": "images/details3.png",
             "imageAfterBlock": 3,
             "blocks": [  
                 {
@@ -320,7 +320,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details4.png",
+            "image": "images/details4.png",
             "imageAfterBlock": 2,
             "blocks": [
                 {
@@ -347,7 +347,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details5.png",
+            "image": "images/details5.png",
             "imageAfterBlock": 1,
             "blocks": [
                 {
@@ -370,7 +370,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details7.png",
+            "image": "images/details7.png",
             "imageAfterBlock": 1,
             "blocks": [
               {
@@ -393,7 +393,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details6.png",
+          "image": "images/details6.png",
           "imageAfterBlock": 1,
           "blocks": [
             {
@@ -416,7 +416,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details8.png",
+            "image": "images/details8.png",
             "imageAfterBlock": 4,
             "blocks": [
               {
@@ -451,7 +451,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details9.png",
+            "image": "images/details9.png",
             "imageAfterBlock": 3,
             "blocks": [
               {
@@ -476,7 +476,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details10.png",
+          "image": "images/details10.png",
           "imageAfterBlock": 0,
           "blocks": [
               {
@@ -508,7 +508,7 @@
     "author": "Candice Wu ",
     "date": "1 Jan 2023",
     "day": "Sunday",
-    "coverImage": "/src/assets/images/blog3.jpg",
+    "coverImage": "images/blog3.jpg",
     "shortDescription": "Introduction to Wireframing and its Principles. Learn from the best in the industry.",
     "categories": [
       { "name": "Design", "className": "text-[#6941C6] bg-[#F9F5FF]" },
@@ -516,7 +516,7 @@
     ],
     "sections" : [
         {
-            "image":"/src/assets/images/details2.png",
+            "image":"images/details2.png",
             "imageAfterBlock": 1 ,
             "blocks":[
                 {
@@ -546,7 +546,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details3.png",
+            "image": "images/details3.png",
             "imageAfterBlock": 3,
             "blocks": [  
                 {
@@ -571,7 +571,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details4.png",
+            "image": "images/details4.png",
             "imageAfterBlock": 2,
             "blocks": [
                 {
@@ -598,7 +598,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details5.png",
+            "image": "images/details5.png",
             "imageAfterBlock": 1,
             "blocks": [
                 {
@@ -621,7 +621,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details7.png",
+            "image": "images/details7.png",
             "imageAfterBlock": 1,
             "blocks": [
               {
@@ -644,7 +644,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details6.png",
+          "image": "images/details6.png",
           "imageAfterBlock": 1,
           "blocks": [
             {
@@ -667,7 +667,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details8.png",
+            "image": "images/details8.png",
             "imageAfterBlock": 4,
             "blocks": [
               {
@@ -702,7 +702,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details9.png",
+            "image": "images/details9.png",
             "imageAfterBlock": 3,
             "blocks": [
               {
@@ -727,7 +727,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details10.png",
+          "image": "images/details10.png",
           "imageAfterBlock": 0,
           "blocks": [
               {
@@ -759,7 +759,7 @@
     "author": "Natali Craig",
     "date": "1 Jan 2023",
     "day": "Sunday",
-    "coverImage": "/src/assets/images/blog4.jpg",
+    "coverImage": "images/blog4.jpg",
     "shortDescription": "Collaboration can make our teams stronger, and our individual designs better.",
     "categories": [
       { "name": "Design", "className": "text-[#6941C6] bg-[#F9F5FF]" },
@@ -767,7 +767,7 @@
     ],
     "sections" : [
         {
-            "image":"/src/assets/images/details2.png",
+            "image":"images/details2.png",
             "imageAfterBlock": 1 ,
             "blocks":[
                 {
@@ -797,7 +797,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details3.png",
+            "image": "images/details3.png",
             "imageAfterBlock": 3,
             "blocks": [  
                 {
@@ -822,7 +822,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details4.png",
+            "image": "images/details4.png",
             "imageAfterBlock": 2,
             "blocks": [
                 {
@@ -849,7 +849,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details5.png",
+            "image": "images/details5.png",
             "imageAfterBlock": 1,
             "blocks": [
                 {
@@ -872,7 +872,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details7.png",
+            "image": "images/details7.png",
             "imageAfterBlock": 1,
             "blocks": [
               {
@@ -895,7 +895,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details6.png",
+          "image": "images/details6.png",
           "imageAfterBlock": 1,
           "blocks": [
             {
@@ -918,7 +918,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details8.png",
+            "image": "images/details8.png",
             "imageAfterBlock": 4,
             "blocks": [
               {
@@ -953,7 +953,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details9.png",
+            "image": "images/details9.png",
             "imageAfterBlock": 3,
             "blocks": [
               {
@@ -978,7 +978,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details10.png",
+          "image": "images/details10.png",
           "imageAfterBlock": 0,
           "blocks": [
               {
@@ -1010,7 +1010,7 @@
     "author": "Drew Cano",
     "date": "1 Jan 2023",
     "day": "Sunday",
-    "coverImage": "/src/assets/images/blog5.jpg",
+    "coverImage": "images/blog5.jpg",
     "shortDescription": "JavaScript frameworks make development easy with extensive features and functionalities.",
     "categories": [
       { "name": "Software Development", "className": "text-[#027A48] bg-[#ECFDF3]" },
@@ -1019,7 +1019,7 @@
     ],
     "sections" : [
         {
-            "image":"/src/assets/images/details2.png",
+            "image":"images/details2.png",
             "imageAfterBlock": 1 ,
             "blocks":[
                 {
@@ -1049,7 +1049,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details3.png",
+            "image": "images/details3.png",
             "imageAfterBlock": 3,
             "blocks": [  
                 {
@@ -1074,7 +1074,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details4.png",
+            "image": "images/details4.png",
             "imageAfterBlock": 2,
             "blocks": [
                 {
@@ -1101,7 +1101,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details5.png",
+            "image": "images/details5.png",
             "imageAfterBlock": 1,
             "blocks": [
                 {
@@ -1124,7 +1124,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details7.png",
+            "image": "images/details7.png",
             "imageAfterBlock": 1,
             "blocks": [
               {
@@ -1147,7 +1147,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details6.png",
+          "image": "images/details6.png",
           "imageAfterBlock": 1,
           "blocks": [
             {
@@ -1170,7 +1170,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details8.png",
+            "image": "images/details8.png",
             "imageAfterBlock": 4,
             "blocks": [
               {
@@ -1205,7 +1205,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details9.png",
+            "image": "images/details9.png",
             "imageAfterBlock": 3,
             "blocks": [
               {
@@ -1230,7 +1230,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details10.png",
+          "image": "images/details10.png",
           "imageAfterBlock": 0,
           "blocks": [
               {
@@ -1262,7 +1262,7 @@
     "author": "Orlando Diggs",
     "date": "1 Jan 2023",
     "day": "Sunday",
-    "coverImage": "/src/assets/images/blog6.jpg",
+    "coverImage": "images/blog6.jpg",
     "shortDescription": "Starting a community doesn’t need to be complicated, but how do you get started?",
     "categories": [
       { "name": "Podcasts", "className": "text-[#6941C6] bg-[#F9F5FF]" },
@@ -1270,7 +1270,7 @@
     ],
     "sections" : [
         {
-            "image":"/src/assets/images/details2.png",
+            "image":"images/details2.png",
             "imageAfterBlock": 1 ,
             "blocks":[
                 {
@@ -1300,7 +1300,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details3.png",
+            "image": "images/details3.png",
             "imageAfterBlock": 3,
             "blocks": [  
                 {
@@ -1325,7 +1325,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details4.png",
+            "image": "images/details4.png",
             "imageAfterBlock": 2,
             "blocks": [
                 {
@@ -1352,7 +1352,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details5.png",
+            "image": "images/details5.png",
             "imageAfterBlock": 1,
             "blocks": [
                 {
@@ -1375,7 +1375,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details7.png",
+            "image": "images/details7.png",
             "imageAfterBlock": 1,
             "blocks": [
               {
@@ -1398,7 +1398,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details6.png",
+          "image": "images/details6.png",
           "imageAfterBlock": 1,
           "blocks": [
             {
@@ -1421,7 +1421,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details8.png",
+            "image": "images/details8.png",
             "imageAfterBlock": 4,
             "blocks": [
               {
@@ -1456,7 +1456,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details9.png",
+            "image": "images/details9.png",
             "imageAfterBlock": 3,
             "blocks": [
               {
@@ -1481,7 +1481,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details10.png",
+          "image": "images/details10.png",
           "imageAfterBlock": 0,
           "blocks": [
               {
@@ -1513,7 +1513,7 @@
     "author": "Drew Cano",
     "date": "1 Jan 2023",
     "day": "Sunday",
-    "coverImage": "/src/assets/images/blog7.jpg",
+    "coverImage": "images/blog7.jpg",
     "shortDescription": "JavaScript frameworks make development easy with extensive features and functionalities.",
     "categories": [
       { "name": "Software Development", "className": "text-[#027A48] bg-[#ECFDF3]" },
@@ -1522,7 +1522,7 @@
     ],
     "sections" : [
         {
-            "image":"/src/assets/images/details2.png",
+            "image":"images/details2.png",
             "imageAfterBlock": 1 ,
             "blocks":[
                 {
@@ -1552,7 +1552,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details3.png",
+            "image": "images/details3.png",
             "imageAfterBlock": 3,
             "blocks": [  
                 {
@@ -1577,7 +1577,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details4.png",
+            "image": "images/details4.png",
             "imageAfterBlock": 2,
             "blocks": [
                 {
@@ -1604,7 +1604,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details5.png",
+            "image": "images/details5.png",
             "imageAfterBlock": 1,
             "blocks": [
                 {
@@ -1627,7 +1627,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details7.png",
+            "image": "images/details7.png",
             "imageAfterBlock": 1,
             "blocks": [
               {
@@ -1650,7 +1650,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details6.png",
+          "image": "images/details6.png",
           "imageAfterBlock": 1,
           "blocks": [
             {
@@ -1673,7 +1673,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details8.png",
+            "image": "images/details8.png",
             "imageAfterBlock": 4,
             "blocks": [
               {
@@ -1708,7 +1708,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details9.png",
+            "image": "images/details9.png",
             "imageAfterBlock": 3,
             "blocks": [
               {
@@ -1733,7 +1733,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details10.png",
+          "image": "images/details10.png",
           "imageAfterBlock": 0,
           "blocks": [
               {
@@ -1765,7 +1765,7 @@
     "author": "Drew Cano",
     "date": "1 Jan 2023",
     "day": "Sunday",
-    "coverImage": "/src/assets/images/blog8.jpg",
+    "coverImage": "images/blog8.jpg",
     "shortDescription": "JavaScript frameworks make development easy with extensive features and functionalities.",
     "categories": [
       { "name": "Software Development", "className": "text-[#027A48] bg-[#ECFDF3]" },
@@ -1774,7 +1774,7 @@
     ],
     "sections" : [
         {
-            "image":"/src/assets/images/details2.png",
+            "image":"images/details2.png",
             "imageAfterBlock": 1 ,
             "blocks":[
                 {
@@ -1804,7 +1804,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details3.png",
+            "image": "images/details3.png",
             "imageAfterBlock": 3,
             "blocks": [  
                 {
@@ -1829,7 +1829,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details4.png",
+            "image": "images/details4.png",
             "imageAfterBlock": 2,
             "blocks": [
                 {
@@ -1856,7 +1856,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details5.png",
+            "image": "images/details5.png",
             "imageAfterBlock": 1,
             "blocks": [
                 {
@@ -1879,7 +1879,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details7.png",
+            "image": "images/details7.png",
             "imageAfterBlock": 1,
             "blocks": [
               {
@@ -1902,7 +1902,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details6.png",
+          "image": "images/details6.png",
           "imageAfterBlock": 1,
           "blocks": [
             {
@@ -1925,7 +1925,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details8.png",
+            "image": "images/details8.png",
             "imageAfterBlock": 4,
             "blocks": [
               {
@@ -1960,7 +1960,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details9.png",
+            "image": "images/details9.png",
             "imageAfterBlock": 3,
             "blocks": [
               {
@@ -1985,7 +1985,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details10.png",
+          "image": "images/details10.png",
           "imageAfterBlock": 0,
           "blocks": [
               {
@@ -2017,7 +2017,7 @@
     "author": "Drew Cano",
     "date": "1 Jan 2023",
     "day": "Sunday",
-    "coverImage": "/src/assets/images/blog9.jpg",
+    "coverImage": "images/blog9.jpg",
     "shortDescription": "JavaScript frameworks make development easy with extensive features and functionalities.",
     "categories": [
       { "name": "Software Development", "className": "text-[#027A48] bg-[#ECFDF3]" },
@@ -2026,7 +2026,7 @@
     ],
     "sections" : [
         {
-            "image":"/src/assets/images/details2.png",
+            "image":"images/details2.png",
             "imageAfterBlock": 1 ,
             "blocks":[
                 {
@@ -2056,7 +2056,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details3.png",
+            "image": "images/details3.png",
             "imageAfterBlock": 3,
             "blocks": [  
                 {
@@ -2081,7 +2081,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details4.png",
+            "image": "images/details4.png",
             "imageAfterBlock": 2,
             "blocks": [
                 {
@@ -2108,7 +2108,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details5.png",
+            "image": "images/details5.png",
             "imageAfterBlock": 1,
             "blocks": [
                 {
@@ -2131,7 +2131,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details7.png",
+            "image": "images/details7.png",
             "imageAfterBlock": 1,
             "blocks": [
               {
@@ -2154,7 +2154,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details6.png",
+          "image": "images/details6.png",
           "imageAfterBlock": 1,
           "blocks": [
             {
@@ -2177,7 +2177,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details8.png",
+            "image": "images/details8.png",
             "imageAfterBlock": 4,
             "blocks": [
               {
@@ -2212,7 +2212,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details9.png",
+            "image": "images/details9.png",
             "imageAfterBlock": 3,
             "blocks": [
               {
@@ -2237,7 +2237,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details10.png",
+          "image": "images/details10.png",
           "imageAfterBlock": 0,
           "blocks": [
               {
@@ -2269,7 +2269,7 @@
     "author": "Drew Cano",
     "date": "1 Jan 2023",
     "day": "Sunday",
-    "coverImage": "/src/assets/images/blog10.jpg",
+    "coverImage": "images/blog10.jpg",
     "shortDescription": "JavaScript frameworks make development easy with extensive features and functionalities.",
     "categories": [
       { "name": "Software Development", "className": "text-[#027A48] bg-[#ECFDF3]" },
@@ -2278,7 +2278,7 @@
     ],
     "sections" : [
         {
-            "image":"/src/assets/images/details2.png",
+            "image":"images/details2.png",
             "imageAfterBlock": 1 ,
             "blocks":[
                 {
@@ -2308,7 +2308,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details3.png",
+            "image": "images/details3.png",
             "imageAfterBlock": 3,
             "blocks": [  
                 {
@@ -2333,7 +2333,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details4.png",
+            "image": "images/details4.png",
             "imageAfterBlock": 2,
             "blocks": [
                 {
@@ -2360,7 +2360,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details5.png",
+            "image": "images/details5.png",
             "imageAfterBlock": 1,
             "blocks": [
                 {
@@ -2383,7 +2383,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details7.png",
+            "image": "images/details7.png",
             "imageAfterBlock": 1,
             "blocks": [
               {
@@ -2406,7 +2406,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details6.png",
+          "image": "images/details6.png",
           "imageAfterBlock": 1,
           "blocks": [
             {
@@ -2429,7 +2429,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details8.png",
+            "image": "images/details8.png",
             "imageAfterBlock": 4,
             "blocks": [
               {
@@ -2464,7 +2464,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details9.png",
+            "image": "images/details9.png",
             "imageAfterBlock": 3,
             "blocks": [
               {
@@ -2489,7 +2489,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details10.png",
+          "image": "images/details10.png",
           "imageAfterBlock": 0,
           "blocks": [
               {
@@ -2521,7 +2521,7 @@
     "author": "Drew Cano",
     "date": "1 Jan 2023",
     "day": "Sunday",
-    "coverImage": "/src/assets/images/blog1.jpg",
+    "coverImage": "images/blog1.jpg",
     "shortDescription": "JavaScript frameworks make development easy with extensive features and functionalities.",
     "categories": [
       { "name": "Software Development", "className": "text-[#027A48] bg-[#ECFDF3]" },
@@ -2530,7 +2530,7 @@
     ],
     "sections" : [
         {
-            "image":"/src/assets/images/details2.png",
+            "image":"images/details2.png",
             "imageAfterBlock": 1 ,
             "blocks":[
                 {
@@ -2560,7 +2560,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details3.png",
+            "image": "images/details3.png",
             "imageAfterBlock": 3,
             "blocks": [  
                 {
@@ -2585,7 +2585,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details4.png",
+            "image": "images/details4.png",
             "imageAfterBlock": 2,
             "blocks": [
                 {
@@ -2612,7 +2612,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details5.png",
+            "image": "images/details5.png",
             "imageAfterBlock": 1,
             "blocks": [
                 {
@@ -2635,7 +2635,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details7.png",
+            "image": "images/details7.png",
             "imageAfterBlock": 1,
             "blocks": [
               {
@@ -2658,7 +2658,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details6.png",
+          "image": "images/details6.png",
           "imageAfterBlock": 1,
           "blocks": [
             {
@@ -2681,7 +2681,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details8.png",
+            "image": "images/details8.png",
             "imageAfterBlock": 4,
             "blocks": [
               {
@@ -2716,7 +2716,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details9.png",
+            "image": "images/details9.png",
             "imageAfterBlock": 3,
             "blocks": [
               {
@@ -2741,7 +2741,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details10.png",
+          "image": "images/details10.png",
           "imageAfterBlock": 0,
           "blocks": [
               {
@@ -2773,7 +2773,7 @@
     "author": "Drew Cano",
     "date": "1 Jan 2023",
     "day": "Sunday",
-    "coverImage": "/src/assets/images/blog2.jpg",
+    "coverImage": "images/blog2.jpg",
     "shortDescription": "JavaScript frameworks make development easy with extensive features and functionalities.",
     "categories": [
       { "name": "Software Development", "className": "text-[#027A48] bg-[#ECFDF3]" },
@@ -2782,7 +2782,7 @@
     ],
     "sections" : [
         {
-            "image":"/src/assets/images/details2.png",
+            "image":"images/details2.png",
             "imageAfterBlock": 1 ,
             "blocks":[
                 {
@@ -2812,7 +2812,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details3.png",
+            "image": "images/details3.png",
             "imageAfterBlock": 3,
             "blocks": [  
                 {
@@ -2837,7 +2837,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details4.png",
+            "image": "images/details4.png",
             "imageAfterBlock": 2,
             "blocks": [
                 {
@@ -2864,7 +2864,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details5.png",
+            "image": "images/details5.png",
             "imageAfterBlock": 1,
             "blocks": [
                 {
@@ -2887,7 +2887,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details7.png",
+            "image": "images/details7.png",
             "imageAfterBlock": 1,
             "blocks": [
               {
@@ -2910,7 +2910,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details6.png",
+          "image": "images/details6.png",
           "imageAfterBlock": 1,
           "blocks": [
             {
@@ -2933,7 +2933,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details8.png",
+            "image": "images/details8.png",
             "imageAfterBlock": 4,
             "blocks": [
               {
@@ -2968,7 +2968,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details9.png",
+            "image": "images/details9.png",
             "imageAfterBlock": 3,
             "blocks": [
               {
@@ -2993,7 +2993,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details10.png",
+          "image": "images/details10.png",
           "imageAfterBlock": 0,
           "blocks": [
               {
@@ -3025,7 +3025,7 @@
     "author": "Drew Cano",
     "date": "1 Jan 2023",
     "day": "Sunday",
-    "coverImage": "/src/assets/images/blog3.jpg",
+    "coverImage": "images/blog3.jpg",
     "shortDescription": "JavaScript frameworks make development easy with extensive features and functionalities.",
     "categories": [
       { "name": "Software Development", "className": "text-[#027A48] bg-[#ECFDF3]" },
@@ -3034,7 +3034,7 @@
     ],
     "sections" : [
         {
-            "image":"/src/assets/images/details2.png",
+            "image":"images/details2.png",
             "imageAfterBlock": 1 ,
             "blocks":[
                 {
@@ -3064,7 +3064,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details3.png",
+            "image": "images/details3.png",
             "imageAfterBlock": 3,
             "blocks": [  
                 {
@@ -3089,7 +3089,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details4.png",
+            "image": "images/details4.png",
             "imageAfterBlock": 2,
             "blocks": [
                 {
@@ -3116,7 +3116,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details5.png",
+            "image": "images/details5.png",
             "imageAfterBlock": 1,
             "blocks": [
                 {
@@ -3139,7 +3139,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details7.png",
+            "image": "images/details7.png",
             "imageAfterBlock": 1,
             "blocks": [
               {
@@ -3162,7 +3162,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details6.png",
+          "image": "images/details6.png",
           "imageAfterBlock": 1,
           "blocks": [
             {
@@ -3185,7 +3185,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details8.png",
+            "image": "images/details8.png",
             "imageAfterBlock": 4,
             "blocks": [
               {
@@ -3220,7 +3220,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details9.png",
+            "image": "images/details9.png",
             "imageAfterBlock": 3,
             "blocks": [
               {
@@ -3245,7 +3245,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details10.png",
+          "image": "images/details10.png",
           "imageAfterBlock": 0,
           "blocks": [
               {
@@ -3277,7 +3277,7 @@
     "author": "Drew Cano",
     "date": "1 Jan 2023",
     "day": "Sunday",
-    "coverImage": "/src/assets/images/blog4.jpg",
+    "coverImage": "images/blog4.jpg",
     "shortDescription": "JavaScript frameworks make development easy with extensive features and functionalities.",
     "categories": [
       { "name": "Software Development", "className": "text-[#027A48] bg-[#ECFDF3]" },
@@ -3286,7 +3286,7 @@
     ],
     "sections" : [
         {
-            "image":"/src/assets/images/details2.png",
+            "image":"images/details2.png",
             "imageAfterBlock": 1 ,
             "blocks":[
                 {
@@ -3316,7 +3316,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details3.png",
+            "image": "images/details3.png",
             "imageAfterBlock": 3,
             "blocks": [  
                 {
@@ -3341,7 +3341,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details4.png",
+            "image": "images/details4.png",
             "imageAfterBlock": 2,
             "blocks": [
                 {
@@ -3368,7 +3368,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details5.png",
+            "image": "images/details5.png",
             "imageAfterBlock": 1,
             "blocks": [
                 {
@@ -3391,7 +3391,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details7.png",
+            "image": "images/details7.png",
             "imageAfterBlock": 1,
             "blocks": [
               {
@@ -3414,7 +3414,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details6.png",
+          "image": "images/details6.png",
           "imageAfterBlock": 1,
           "blocks": [
             {
@@ -3437,7 +3437,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details8.png",
+            "image": "images/details8.png",
             "imageAfterBlock": 4,
             "blocks": [
               {
@@ -3472,7 +3472,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details9.png",
+            "image": "images/details9.png",
             "imageAfterBlock": 3,
             "blocks": [
               {
@@ -3497,7 +3497,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details10.png",
+          "image": "images/details10.png",
           "imageAfterBlock": 0,
           "blocks": [
               {
@@ -3529,7 +3529,7 @@
     "author": "Drew Cano",
     "date": "1 Jan 2023",
     "day": "Sunday",
-    "coverImage": "/src/assets/images/blog5.jpg",
+    "coverImage": "images/blog5.jpg",
     "shortDescription": "JavaScript frameworks make development easy with extensive features and functionalities.",
     "categories": [
       { "name": "Software Development", "className": "text-[#027A48] bg-[#ECFDF3]" },
@@ -3538,7 +3538,7 @@
     ],
     "sections" : [
         {
-            "image":"/src/assets/images/details2.png",
+            "image":"images/details2.png",
             "imageAfterBlock": 1 ,
             "blocks":[
                 {
@@ -3568,7 +3568,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details3.png",
+            "image": "images/details3.png",
             "imageAfterBlock": 3,
             "blocks": [  
                 {
@@ -3593,7 +3593,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details4.png",
+            "image": "images/details4.png",
             "imageAfterBlock": 2,
             "blocks": [
                 {
@@ -3620,7 +3620,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details5.png",
+            "image": "images/details5.png",
             "imageAfterBlock": 1,
             "blocks": [
                 {
@@ -3643,7 +3643,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details7.png",
+            "image": "images/details7.png",
             "imageAfterBlock": 1,
             "blocks": [
               {
@@ -3666,7 +3666,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details6.png",
+          "image": "images/details6.png",
           "imageAfterBlock": 1,
           "blocks": [
             {
@@ -3689,7 +3689,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details8.png",
+            "image": "images/details8.png",
             "imageAfterBlock": 4,
             "blocks": [
               {
@@ -3724,7 +3724,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details9.png",
+            "image": "images/details9.png",
             "imageAfterBlock": 3,
             "blocks": [
               {
@@ -3749,7 +3749,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details10.png",
+          "image": "images/details10.png",
           "imageAfterBlock": 0,
           "blocks": [
               {
@@ -3781,7 +3781,7 @@
     "author": "Drew Cano",
     "date": "1 Jan 2023",
     "day": "Sunday",
-    "coverImage": "/src/assets/images/blog6.jpg",
+    "coverImage": "images/blog6.jpg",
     "shortDescription": "JavaScript frameworks make development easy with extensive features and functionalities.",
     "categories": [
       { "name": "Software Development", "className": "text-[#027A48] bg-[#ECFDF3]" },
@@ -3790,7 +3790,7 @@
     ],
     "sections" : [
         {
-            "image":"/src/assets/images/details2.png",
+            "image":"images/details2.png",
             "imageAfterBlock": 1 ,
             "blocks":[
                 {
@@ -3820,7 +3820,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details3.png",
+            "image": "images/details3.png",
             "imageAfterBlock": 3,
             "blocks": [  
                 {
@@ -3845,7 +3845,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details4.png",
+            "image": "images/details4.png",
             "imageAfterBlock": 2,
             "blocks": [
                 {
@@ -3872,7 +3872,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details5.png",
+            "image": "images/details5.png",
             "imageAfterBlock": 1,
             "blocks": [
                 {
@@ -3895,7 +3895,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details7.png",
+            "image": "images/details7.png",
             "imageAfterBlock": 1,
             "blocks": [
               {
@@ -3918,7 +3918,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details6.png",
+          "image": "images/details6.png",
           "imageAfterBlock": 1,
           "blocks": [
             {
@@ -3941,7 +3941,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details8.png",
+            "image": "images/details8.png",
             "imageAfterBlock": 4,
             "blocks": [
               {
@@ -3976,7 +3976,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details9.png",
+            "image": "images/details9.png",
             "imageAfterBlock": 3,
             "blocks": [
               {
@@ -4001,7 +4001,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details10.png",
+          "image": "images/details10.png",
           "imageAfterBlock": 0,
           "blocks": [
               {
@@ -4033,7 +4033,7 @@
     "author": "Olivia Rhye",
     "date": "1 Jan 2023",
     "day": "Sunday",
-    "coverImage": "/src/assets/images/blog7.jpg",
+    "coverImage": "images/blog7.jpg",
     "shortDescription": "How do you create compelling presentations that wow your colleagues and impress your managers?",
     "categories": [
       { "name": "Design", "className": "text-[#6941C6] bg-[#F9F5FF]" },
@@ -4042,7 +4042,7 @@
     ],
     "sections" : [
         {
-            "image":"/src/assets/images/details2.png",
+            "image":"images/details2.png",
             "imageAfterBlock": 1 ,
             "blocks":[
                 {
@@ -4072,7 +4072,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details3.png",
+            "image": "images/details3.png",
             "imageAfterBlock": 3,
             "blocks": [  
                 {
@@ -4097,7 +4097,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details4.png",
+            "image": "images/details4.png",
             "imageAfterBlock": 2,
             "blocks": [
                 {
@@ -4124,7 +4124,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details5.png",
+            "image": "images/details5.png",
             "imageAfterBlock": 1,
             "blocks": [
                 {
@@ -4147,7 +4147,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details7.png",
+            "image": "images/details7.png",
             "imageAfterBlock": 1,
             "blocks": [
               {
@@ -4170,7 +4170,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details6.png",
+          "image": "images/details6.png",
           "imageAfterBlock": 1,
           "blocks": [
             {
@@ -4193,7 +4193,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details8.png",
+            "image": "images/details8.png",
             "imageAfterBlock": 4,
             "blocks": [
               {
@@ -4228,7 +4228,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details9.png",
+            "image": "images/details9.png",
             "imageAfterBlock": 3,
             "blocks": [
               {
@@ -4253,7 +4253,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details10.png",
+          "image": "images/details10.png",
           "imageAfterBlock": 0,
           "blocks": [
               {
@@ -4285,7 +4285,7 @@
     "author": "Phoenix Baker",
     "date": "1 Jan 2023",
     "day": "Sunday",
-    "coverImage": "/src/assets/images/blog8.jpg",
+    "coverImage": "images/blog8.jpg",
     "shortDescription": "Linear helps streamline software projects, sprints, tasks, and bug tracking. Here’s how to get...",
     "categories": [
       { "name": "Design", "className": "text-[#026AA2] bg-[#F0F9FF]" },
@@ -4293,7 +4293,7 @@
     ],
     "sections" : [
         {
-            "image":"/src/assets/images/details2.png",
+            "image":"images/details2.png",
             "imageAfterBlock": 1 ,
             "blocks":[
                 {
@@ -4323,7 +4323,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details3.png",
+            "image": "images/details3.png",
             "imageAfterBlock": 3,
             "blocks": [  
                 {
@@ -4348,7 +4348,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details4.png",
+            "image": "images/details4.png",
             "imageAfterBlock": 2,
             "blocks": [
                 {
@@ -4375,7 +4375,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details5.png",
+            "image": "images/details5.png",
             "imageAfterBlock": 1,
             "blocks": [
                 {
@@ -4398,7 +4398,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details7.png",
+            "image": "images/details7.png",
             "imageAfterBlock": 1,
             "blocks": [
               {
@@ -4421,7 +4421,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details6.png",
+          "image": "images/details6.png",
           "imageAfterBlock": 1,
           "blocks": [
             {
@@ -4444,7 +4444,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details8.png",
+            "image": "images/details8.png",
             "imageAfterBlock": 4,
             "blocks": [
               {
@@ -4479,7 +4479,7 @@
             ]
         },
         {
-            "image": "/src/assets/images/details9.png",
+            "image": "images/details9.png",
             "imageAfterBlock": 3,
             "blocks": [
               {
@@ -4504,7 +4504,7 @@
             ]
         },
         {
-          "image": "/src/assets/images/details10.png",
+          "image": "images/details10.png",
           "imageAfterBlock": 0,
           "blocks": [
               {
@@ -4536,7 +4536,7 @@
     "author": "Lana Steiner",
     "date": "1 Jan 2023",
     "day": "Sunday",
-    "coverImage": "/src/assets/images/blog9.jpg",
+    "coverImage": "images/blog9.jpg",
     "shortDescription": "The rise of RESTful APIs has been met by a rise in tools for creating, testing, and manag...",
     "categories": [
       { "name": "Design", "className": "text-[#027A48] bg-[#ECFDF3]" },
@@ -4787,7 +4787,7 @@
     "author": "Olivia Rhye",
     "date": "1 Jan 2023",
     "day": "Sunday",
-    "coverImage": "/src/assets/images/blog10.jpg",
+    "coverImage": "images/blog10.jpg",
     "shortDescription": "A grid system is a design tool used to arrange content on a webpage. It is a series of vertical and horizontal lines that create a matrix of intersecting points, which can be used to align and organize page elements. Grid systems are used to create a consistent look and feel across a website, and can help to make the layout more visually appealing and easier to navigate.",
     "categories": [
       { "name": "Design", "className": "text-[#6941C6] bg-[#F9F5FF]" },
@@ -4795,7 +4795,7 @@
     ],
     "sections" : [
       {
-        "image":"/src/assets/images/details2.png",
+        "image":"images/details2.png",
         "imageAfterBlock": 1 ,
         "blocks":[
           {
@@ -4825,7 +4825,7 @@
       ]
       },
       {
-        "image": "/src/assets/images/details3.png",
+        "image": "images/details3.png",
         "imageAfterBlock": 3,
         "blocks": [  
             {
@@ -4850,7 +4850,7 @@
         ]
       },
       {
-        "image": "/src/assets/images/details4.png",
+        "image": "images/details4.png",
         "imageAfterBlock": 2,
         "blocks": [
             {
@@ -4877,7 +4877,7 @@
         ]
       },
       {
-        "image": "/src/assets/images/details5.png",
+        "image": "images/details5.png",
         "imageAfterBlock": 1,
         "blocks": [
           {
@@ -4900,7 +4900,7 @@
       ]
       },
       {
-      "image": "/src/assets/images/details7.png",
+      "image": "images/details7.png",
       "imageAfterBlock": 1,
       "blocks": [
         {
@@ -4923,7 +4923,7 @@
         ]
       },
       {
-        "image": "/src/assets/images/details6.png",
+        "image": "images/details6.png",
         "imageAfterBlock": 1,
         "blocks": [
           {
@@ -4946,7 +4946,7 @@
         ]
       },
       {
-        "image": "/src/assets/images/details8.png",
+        "image": "images/details8.png",
         "imageAfterBlock": 4,
         "blocks": [
           {
@@ -4981,7 +4981,7 @@
           ]
       },
       {
-          "image": "/src/assets/images/details9.png",
+          "image": "images/details9.png",
           "imageAfterBlock": 3,
           "blocks": [
             {
@@ -5006,7 +5006,7 @@
           ]
       },
       {
-        "image": "/src/assets/images/details10.png",
+        "image": "images/details10.png",
         "imageAfterBlock": 0,
         "blocks": [
             {
