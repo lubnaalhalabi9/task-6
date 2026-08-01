@@ -31,7 +31,7 @@ const AllBlogs = () => {
                     <BlogCard
                     key={blog.id}
                     id={blog.id}
-                    coverImage={import.meta.env.BASE_URL  + blog.coverImage}
+                    coverImage={blog.coverImage}
                     title={blog.title}
                     author={blog.author}
                     date={blog.date}
